@@ -1,0 +1,32 @@
+nazwa;rynek;rodzaj;zrodlo;symbol
+# Każdy wiersz to jeden instrument. Linie zaczynające się od # są pomijane.
+# rynek: akcje / obligacje / forex / inne   rodzaj: cena / rentownosc
+# zrodlo: yahoo / fred / nbp / stooq / plik (symbol = nazwa pliku CSV w tym folderze)
+S&P 500;akcje;cena;yahoo;^GSPC
+Nasdaq 100;akcje;cena;yahoo;^NDX
+Dow Jones;akcje;cena;yahoo;^DJI
+DAX;akcje;cena;yahoo;^GDAXI
+Euro Stoxx 50;akcje;cena;yahoo;^STOXX50E
+FTSE 100;akcje;cena;yahoo;^FTSE
+CAC 40;akcje;cena;yahoo;^FCHI
+Nikkei 225;akcje;cena;yahoo;^N225
+Hang Seng;akcje;cena;yahoo;^HSI
+Rynki wschodzące (ETF EEM);akcje;cena;yahoo;EEM
+WIG20;akcje;cena;stooq;wig20
+WIG;akcje;cena;stooq;wig
+Rentowność USA 10 lat;obligacje;rentownosc;fred;DGS10
+Rentowność USA 2 lata;obligacje;rentownosc;fred;DGS2
+Obligacje USA 20+ lat (ETF TLT);obligacje;cena;yahoo;TLT
+Obligacje USA 7-10 lat (ETF IEF);obligacje;cena;yahoo;IEF
+Rentowność Polska 10 lat;obligacje;rentownosc;stooq;10ply.b
+Rentowność Niemcy 10 lat;obligacje;rentownosc;stooq;10dey.b
+EUR/USD;forex;cena;yahoo;EURUSD=X
+USD/JPY;forex;cena;yahoo;JPY=X
+GBP/USD;forex;cena;yahoo;GBPUSD=X
+USD/CHF;forex;cena;yahoo;CHF=X
+EUR/PLN (NBP);forex;cena;nbp;EUR
+USD/PLN (NBP);forex;cena;nbp;USD
+CHF/PLN (NBP);forex;cena;nbp;CHF
+GBP/PLN (NBP);forex;cena;nbp;GBP
+Złoto;inne;cena;yahoo;GC=F
+Ropa Brent;inne;cena;yahoo;BZ=F
