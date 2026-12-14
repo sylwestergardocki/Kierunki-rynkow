@@ -1,0 +1,75 @@
+﻿instrument;data_prognozy;horyzont_sesji;kierunek;trafnosc_modelu;wartosc_bazowa;data_rozliczenia;wartosc_koncowa;wynik
+S&P 500;2026-12-14;3;spadek;0.480;6999.68994140625;;;oczekuje
+S&P 500;2026-12-14;5;spadek;0.536;6999.68994140625;;;oczekuje
+S&P 500;2026-12-14;10;spadek;0.472;6999.68994140625;;;oczekuje
+Nasdaq 100;2026-12-14;5;spadek;0.534;26025.025390625;;;oczekuje
+Dow Jones;2026-12-14;1;spadek;0.453;48578.671875;;;oczekuje
+Dow Jones;2026-12-14;3;spadek;0.505;48578.671875;;;oczekuje
+Dow Jones;2026-12-14;5;spadek;0.464;48578.671875;;;oczekuje
+Dow Jones;2026-12-14;10;spadek;0.450;48578.671875;;;oczekuje
+Euro Stoxx 50;2026-12-14;5;spadek;0.429;6075.14990234375;;;oczekuje
+Euro Stoxx 50;2026-12-14;21;wzrost;0.579;6075.14990234375;;;oczekuje
+FTSE 100;2026-12-14;3;wzrost;0.498;10757.7099609375;;;oczekuje
+FTSE 100;2026-12-14;5;spadek;0.467;10757.7099609375;;;oczekuje
+FTSE 100;2026-12-14;10;wzrost;0.583;10757.7099609375;;;oczekuje
+FTSE 100;2026-12-14;21;wzrost;0.653;10757.7099609375;;;oczekuje
+CAC 40;2026-12-14;3;wzrost;0.474;8216.080078125;;;oczekuje
+CAC 40;2026-12-14;5;spadek;0.481;8216.080078125;;;oczekuje
+Nikkei 225;2026-12-11;10;spadek;0.544;57564.609375;;;oczekuje
+Nikkei 225;2026-12-11;21;spadek;0.629;57564.609375;;;oczekuje
+Hang Seng;2026-12-11;1;spadek;0.554;22227.41015625;;;oczekuje
+Hang Seng;2026-12-11;5;spadek;0.485;22227.41015625;;;oczekuje
+Rynki wschodzące (ETF EEM);2026-12-14;1;spadek;0.477;56.51499938964844;;;oczekuje
+Rynki wschodzące (ETF EEM);2026-12-14;3;spadek;0.549;56.51499938964844;;;oczekuje
+Rynki wschodzące (ETF EEM);2026-12-14;5;spadek;0.541;56.51499938964844;;;oczekuje
+Rynki wschodzące (ETF EEM);2026-12-14;10;spadek;0.564;56.51499938964844;;;oczekuje
+Rynki wschodzące (ETF EEM);2026-12-14;21;spadek;0.576;56.51499938964844;;;oczekuje
+Obligacje USA 20+ lat (ETF TLT);2026-12-14;1;spadek;0.568;82.3550033569336;;;oczekuje
+Obligacje USA 20+ lat (ETF TLT);2026-12-14;3;spadek;0.644;82.3550033569336;;;oczekuje
+Obligacje USA 20+ lat (ETF TLT);2026-12-14;5;spadek;0.355;82.3550033569336;;;oczekuje
+Obligacje USA 20+ lat (ETF TLT);2026-12-14;10;spadek;0.565;82.3550033569336;;;oczekuje
+Obligacje USA 20+ lat (ETF TLT);2026-12-14;21;spadek;0.783;82.3550033569336;;;oczekuje
+EUR/USD;2026-12-14;1;spadek;0.512;1.0745755434036255;;;oczekuje
+EUR/USD;2026-12-14;3;spadek;0.534;1.0745755434036255;;;oczekuje
+EUR/USD;2026-12-14;5;spadek;0.505;1.0745755434036255;;;oczekuje
+EUR/USD;2026-12-14;21;spadek;0.268;1.0745755434036255;;;oczekuje
+USD/JPY;2026-12-14;1;spadek;0.485;161.80599975585938;;;oczekuje
+USD/JPY;2026-12-14;3;spadek;0.460;161.80599975585938;;;oczekuje
+USD/JPY;2026-12-14;5;spadek;0.511;161.80599975585938;;;oczekuje
+USD/JPY;2026-12-14;10;spadek;0.585;161.80599975585938;;;oczekuje
+USD/JPY;2026-12-14;21;spadek;0.448;161.80599975585938;;;oczekuje
+GBP/USD;2026-12-14;1;wzrost;0.516;1.2845710515975952;;;oczekuje
+GBP/USD;2026-12-14;3;wzrost;0.544;1.2845710515975952;;;oczekuje
+GBP/USD;2026-12-14;5;wzrost;0.604;1.2845710515975952;;;oczekuje
+GBP/USD;2026-12-14;10;wzrost;0.475;1.2845710515975952;;;oczekuje
+GBP/USD;2026-12-14;21;wzrost;0.346;1.2845710515975952;;;oczekuje
+USD/CHF;2026-12-14;1;wzrost;0.523;0.8666200041770935;;;oczekuje
+USD/CHF;2026-12-14;3;spadek;0.590;0.8666200041770935;;;oczekuje
+USD/CHF;2026-12-14;5;spadek;0.705;0.8666200041770935;;;oczekuje
+USD/CHF;2026-12-14;10;spadek;0.450;0.8666200041770935;;;oczekuje
+USD/CHF;2026-12-14;21;wzrost;0.453;0.8666200041770935;;;oczekuje
+EUR/PLN (NBP);2026-12-14;3;wzrost;0.455;4.4621;;;oczekuje
+EUR/PLN (NBP);2026-12-14;5;wzrost;0.512;4.4621;;;oczekuje
+EUR/PLN (NBP);2026-12-14;10;wzrost;0.523;4.4621;;;oczekuje
+EUR/PLN (NBP);2026-12-14;21;wzrost;0.636;4.4621;;;oczekuje
+USD/PLN (NBP);2026-12-14;1;wzrost;0.525;4.1458;;;oczekuje
+USD/PLN (NBP);2026-12-14;3;wzrost;0.538;4.1458;;;oczekuje
+USD/PLN (NBP);2026-12-14;5;wzrost;0.468;4.1458;;;oczekuje
+USD/PLN (NBP);2026-12-14;10;wzrost;0.500;4.1458;;;oczekuje
+USD/PLN (NBP);2026-12-14;21;wzrost;0.333;4.1458;;;oczekuje
+CHF/PLN (NBP);2026-12-14;5;wzrost;0.436;4.7941;;;oczekuje
+GBP/PLN (NBP);2026-12-14;1;wzrost;0.484;5.3432;;;oczekuje
+GBP/PLN (NBP);2026-12-14;3;wzrost;0.549;5.3432;;;oczekuje
+GBP/PLN (NBP);2026-12-14;5;wzrost;0.519;5.3432;;;oczekuje
+GBP/PLN (NBP);2026-12-14;10;wzrost;0.620;5.3432;;;oczekuje
+GBP/PLN (NBP);2026-12-14;21;wzrost;0.643;5.3432;;;oczekuje
+Złoto;2026-12-14;1;spadek;0.528;3686.800048828125;;;oczekuje
+Złoto;2026-12-14;3;spadek;0.610;3686.800048828125;;;oczekuje
+Złoto;2026-12-14;5;spadek;0.542;3686.800048828125;;;oczekuje
+Złoto;2026-12-14;10;spadek;0.555;3686.800048828125;;;oczekuje
+Złoto;2026-12-14;21;spadek;0.471;3686.800048828125;;;oczekuje
+Ropa Brent;2026-12-14;1;spadek;0.460;84.80000305175781;;;oczekuje
+Ropa Brent;2026-12-14;3;spadek;0.495;84.80000305175781;;;oczekuje
+Ropa Brent;2026-12-14;5;spadek;0.518;84.80000305175781;;;oczekuje
+Ropa Brent;2026-12-14;10;spadek;0.461;84.80000305175781;;;oczekuje
+Ropa Brent;2026-12-14;21;wzrost;0.458;84.80000305175781;;;oczekuje
