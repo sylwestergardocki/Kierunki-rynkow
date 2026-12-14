@@ -1,0 +1,39 @@
+name: Prognozy codzienne
+
+on:
+  schedule:
+    # 21:45 UTC = 22:45 czasu polskiego zimą (23:45 latem), od poniedziałku do piątku
+    - cron: "45 21 * * 1-5"
+  workflow_dispatch: {}   # przycisk „Run workflow” do ręcznego uruchomienia
+
+permissions:
+  contents: write
+
+concurrency:
+  group: prognozy
+  cancel-in-progress: false
+
+jobs:
+  prognozy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TZ: Europe/Warsaw
+      STOOQ_APIKEY: ${{ secrets.STOOQ_APIKEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Instalacja bibliotek
+        run: pip install -r requirements.txt
+      - name: Pobranie danych i prognozy
+        run: python prognozy.py --chmura
+      - name: Zapis wyników w repozytorium
+        run: |
+          git config user.name "kierunki-bot"
+          git config user.email "kierunki-bot@users.noreply.github.com"
+          git add -A dane dziennik.csv docs
+          git diff --cached --quiet || git commit -m "Prognozy $(date +%F)"
+          git push
